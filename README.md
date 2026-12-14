@@ -32,7 +32,6 @@ The owner of Double J Stores wanted to know:
 
 - **Microsoft Excel**: data cleaning and validation
 - **Power BI**: data modelling, DAX measures and dashboards
-- **Claude (AI assistant)**: support with formulas, DAX and presentation drafting
 
 ## Data Cleaning Summary
 
@@ -45,7 +44,7 @@ The owner of Double J Stores wanted to know:
 | Dates stored as text (day-first) | Converted to real dates, formatted dd/mm/yyyy |
 | Calculation checks | Quantity × Unit Price = Total, and Cash + POS = Total, on all rows |
 
-Full details are in the [Data Cleaning Log](docs/DOUBLE_J_STORES_Cleaning_LOG.docx).
+Full details are in the [Data Cleaning Log](doc/DJ STORES Cleaning LOG.docx).
 
 ## Data Model and DAX Measures
 
@@ -108,7 +107,7 @@ Slicers for Month, Category and Payment Method are available on both pages.
 ```
 ├── README.md
 ├── data/
-│   └── Double_J_Stores_Sales_Clean.xlsx   (only if the business agrees)
+│   └── DJ_Stores_Sales Clean.xlsx   
 ├── dashboard/
 │   └── Group_1.pbix
 ├── docs/
@@ -118,13 +117,3 @@ Slicers for Month, Category and Payment Method are available on both pages.
     ├── dashboard_page1.png
     └── dashboard_page2.png
 ```
-
-## How to Use
-
-1. Download `Group_1.pbix` and open it in Power BI Desktop.
-2. If asked, point the `Sales` query to the cleaned Excel file (`Clean_Data` sheet).
-3. Use the slicers to explore sales by month, category and payment method.
-
-## Team
-
-**Group 1, TECH4Youth Data Analysis Cohort 1**
