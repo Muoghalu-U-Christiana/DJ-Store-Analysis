@@ -74,11 +74,11 @@ The full list of measures is in the cleaning log document.
 **Page 1: Sales Performance & Payments**
 KPI cards, monthly revenue trend, revenue by day of week, and cash vs POS split.
 
-[Executive Overview]-(Dashboard-1.png)
+[Executive Overview](Dashboard-1.png)
 
 **Page 2: Products & Categories**
 Top product and category cards, revenue and units by product, and revenue, units and transactions by category.
-(Dashboard-2.png)
+[Product Analysis](image/Dashboard-2.png)
 
 Slicers for Month, Category and Payment Method are available on both pages.
 
